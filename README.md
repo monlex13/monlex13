@@ -8,7 +8,7 @@
 
 ## Open source fixes
 
-As of 27 December 2026, [55 of my fixes have been merged across 49 projects](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Amonlex13+-user%3Amonlex13+-repo%3Abrabadu%2Fawesome-fonts&type=pullrequests).
+As of 27 December 2026, [61 of my fixes have been merged across 55 projects](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Amonlex13+-user%3Amonlex13+-repo%3Abrabadu%2Fawesome-fonts&type=pullrequests).
 
 - [m3-cards](https://github.com/j0sp0r/m3-cards/pull/222) shows the correct electricity rate during off-peak hours.
 - [llm-subtrans](https://github.com/machinewrapped/llm-subtrans/pull/585) uses the selected model family even when two providers list the same model.
