@@ -4,6 +4,14 @@
 <a href="https://monlex13.github.io/use-by/"><img src="use-by-card.png" width="49%" alt="use-by: spends Claude and OpenAI credits overnight, before they expire"></a>
 <a href="https://monlex13.github.io/photodolly/"><img src="photodolly-card.png" width="49%" alt="photodolly: turn one photo into a camera move, the photo stays on your device"></a>
 
-I also fix bugs in projects I come across: [42 fixes merged in 36 projects](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Amonlex13+-user%3Amonlex13&type=pullrequests), among them [umi](https://github.com/umijs/umi/pull/13548), [Ludwig](https://github.com/ludwig-ai/ludwig/pull/4280) and [clawd-on-desk](https://github.com/rullerzhou-afk/clawd-on-desk/pull/1536).
+[Try repofilm on a photodolly release](https://monlex13.github.io/repofilm/#monlex13/photodolly/releases/tag/v0.2.0)
+
+## Open source fixes
+
+As of 27 December 2026, [55 of my fixes have been merged across 49 projects](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Amonlex13+-user%3Amonlex13+-repo%3Abrabadu%2Fawesome-fonts&type=pullrequests).
+
+- [m3-cards](https://github.com/j0sp0r/m3-cards/pull/222) shows the correct electricity rate during off-peak hours.
+- [llm-subtrans](https://github.com/machinewrapped/llm-subtrans/pull/585) uses the selected model family even when two providers list the same model.
+- [json-2-csv](https://github.com/mrodrig/json-2-csv/pull/330) keeps a configured `0` or `false` when exporting empty arrays.
 
 monlexdev@icloud.com
